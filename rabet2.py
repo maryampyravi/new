@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 from new_employee import enter_employ
-df=pd.read_excel("F:\\project\\pro_rabet\\Data Set.xlsx",sheet_name="Production Staff")
+df=pd.read_excel("Data Set.xlsx",sheet_name="Production Staff")
 df=df[['Employee Name','Pay','Manager Name','Abutments/Hour Wk 1']]
 #تابعی که نام کارمند را می گیره و با اسامی کارمند ها در ستون هربوطه مقایسه می کنه
 # contains  اسامی شامل اسم وارد شده به تابع را فیلتر می کنه
@@ -28,6 +28,7 @@ new_AbutmentsHou_Wk_1=st.text_input("Abu wk 1")
 
 df_2=enter_employ(new_name,new_pay,new_manager,new_AbutmentsHou_Wk_1)
 df_new=pd.concat([df,df_2],ignore_index=True)
-df_new.to_excel("f:\\project\\pro_rabet\\Data_new.xlsx")
+df_new.to_excel("Data_new.xlsx")
 
   
+
